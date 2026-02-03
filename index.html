@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หอประทีปจันทรา - เมนูโรงเตี๊ยม</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;700&family=Noto+Sans+Thai:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #1a1a1a;
+            font-family: 'Sarabun', 'Noto Sans Thai', sans-serif;
+            color: #d4c09d;
+        }
+        .parchment {
+            background: #f4e4bc;
+            background-image: url('https://www.transparenttextures.com/patterns/parchment.png');
+            box-shadow: 0 0 50px rgba(0,0,0,0.8), inset 0 0 100px rgba(139, 69, 19, 0.2);
+            border: 15px solid #3d2b1f;
+            border-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50"><rect width="50" height="50" fill="none" stroke="%233d2b1f" stroke-width="10"/></svg>') 15;
+        }
+        .chinese-font {
+            font-family: "Microsoft YaHei", "SimHei", sans-serif;
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+        }
+        .header-title {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            border-bottom: 2px solid #8b4513;
+        }
+        .menu-item {
+            border-bottom: 1px dashed rgba(139, 69, 19, 0.3);
+        }
+        .stamp {
+            color: #b22222;
+            border: 2px solid #b22222;
+            padding: 5px;
+            font-weight: bold;
+            transform: rotate(-15deg);
+            display: inline-block;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8 flex justify-center">
+    
+    <div class="parchment max-w-4xl w-full p-6 md:p-12 relative overflow-hidden text-[#3d2b1f]">
+        
+        <!-- Header Section -->
+        <div class="text-center mb-10 relative">
+            <div class="absolute top-0 right-0 chinese-font text-3xl font-bold opacity-20">月盏楼</div>
+            <h1 class="text-5xl md:text-6xl font-bold mb-2 header-title pb-2">หอประทีปจันทรา</h1>
+            <p class="text-2xl italic font-semibold text-[#8b4513]">月盏楼 (เยว่จ่านโหลว)</p>
+            
+            <div class="mt-6 border-y-2 border-[#8b4513] py-4 bg-white/30">
+                <p class="text-xl md:text-2xl font-bold">
+                    "ที่นี่มีสุราล้ำรส อาหารเลิศรส ข่าวสารทั่วแคว้น และมิตรภาพไร้พรมแดน"
+                </p>
+                <p class="text-lg mt-2 opacity-80">美酒佳肴 • 四海訊息 • 情誼無疆</p>
+            </div>
+        </div>
+
+        <!-- Main Content Section -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            
+            <!-- Left Column: Menu Items -->
+            <div class="space-y-6">
+                <h2 class="text-3xl font-bold border-l-8 border-[#8b4513] pl-4 mb-6">ตำรับยุทธภพ</h2>
+                
+                <div class="menu-item pb-4">
+                    <div class="flex justify-between items-end">
+                        <h3 class="text-xl font-bold">พยัคฆ์พันไพรร้อยใจ</h3>
+                        <span class="font-bold">๔๐ ตำลึง</span>
+                    </div>
+                    <p class="text-sm italic opacity-70">(หมูสามชั้นพันหน่อไม้ฝรั่งย่างซอสแดง)</p>
+                    <p class="mt-1">หมูป่าจากยอดเขา พันด้วยไผ่หยกสวรรค์ ย่างไฟมังกรจนหอมกรุ่น</p>
+                </div>
+
+                <div class="menu-item pb-4">
+                    <div class="flex justify-between items-end">
+                        <h3 class="text-xl font-bold">ศิลาทองคำพ่นไฟ</h3>
+                        <span class="font-bold">๓๕ ตำลึง</span>
+                    </div>
+                    <p class="text-sm italic opacity-70">(เต้าหู้ทอดพริกเกลือ)</p>
+                    <p class="mt-1">เต้าหู้แกร่งดังศิลา ทอดจนเป็นสีทองอร่าม โรยด้วยผงเถ้าอัคคีรสเผ็ดร้อน</p>
+                </div>
+
+                <div class="menu-item pb-4">
+                    <div class="flex justify-between items-end">
+                        <h3 class="text-xl font-bold">หงส์แดงระบำเพลิง</h3>
+                        <span class="font-bold">๔๕ ตำลึง</span>
+                    </div>
+                    <p class="text-sm italic opacity-70">(ปีกไก่ทอดพริกแห้งเสฉวน)</p>
+                    <p class="mt-1">ปีกปักษาสวรรค์ คลุกเคล้าท่ามกลางหุบเขาพริกแดง ทอดจนกรอบดุจระบำเพลิง</p>
+                </div>
+
+                <div class="menu-item pb-4">
+                    <div class="flex justify-between items-end">
+                        <h3 class="text-xl font-bold">พลองหยกปราบมังกร</h3>
+                        <span class="font-bold">๒๕ ตำลึง</span>
+                    </div>
+                    <p class="text-sm italic opacity-70">(ยำแตงกวาทุบน้ำมันพริก)</p>
+                    <p class="mt-1">แตงกวาสดที่ถูกสยบด้วยกำลังภายใน ทุบจนเข้าเนื้อ คลุกเคล้าน้ำมันพริกหอม</p>
+                </div>
+
+                <div class="menu-item pb-4">
+                    <div class="flex justify-between items-end">
+                        <h3 class="text-xl font-bold">มุกมังกรลายคราม</h3>
+                        <span class="font-bold">๑๕ ตำลึง/ฟอง</span>
+                    </div>
+                    <p class="text-sm italic opacity-70">(ไข่ต้มใบชาโบราณ)</p>
+                    <p class="mt-1">ไข่สวรรค์เคี่ยวในน้ำทิพย์ใบชาข้ามคืน จนเกิดลายลักษณ์วิจิตรดุจเครื่องลายคราม</p>
+                </div>
+
+                <div class="menu-item pb-4">
+                    <div class="flex justify-between items-end">
+                        <h3 class="text-xl font-bold">หมอกเมฆาสีชาด</h3>
+                        <span class="font-bold">๓๘ ตำลึง</span>
+                    </div>
+                    <p class="text-sm italic opacity-70">(เกี๊ยวซ่าราดซอสเผ็ด)</p>
+                    <p class="mt-1">แป้งนุ่มดุจปุยเมฆ ซ่อนรสเผ็ดร้อนดั่งโลหิตมังกรไว้ภายใน</p>
+                </div>
+            </div>
+
+            <!-- Right Column: Images & Atmosphere -->
+            <div class="flex flex-col space-y-6">
+                <div class="bg-white/40 p-2 rounded-lg shadow-inner">
+                    
+                    <!-- Placeholder for the composite image user generated -->
+                    <div class="w-full h-80 bg-gray-300 flex items-center justify-center rounded border-2 border-[#8b4513] overflow-hidden">
+                        <div><img src="motto-pic.png" alt=""></div>
+                    </div>
+                    <div class="h-1"></div>
+                    <div class="w-full h-80 bg-gray-300 flex items-center justify-center rounded border-2 border-[#8b4513] overflow-hidden">
+                        <div><img src="menu-pic.png" alt=""></div>
+                    </div>
+                        
+                </div>
+
+                <div class="bg-[#8b4513]/10 p-6 rounded-lg border border-[#8b4513]/30">
+                    <h3 class="text-2xl font-bold mb-4 flex items-center">
+                        <span class="mr-2">🏮</span> บรรยากาศหอประทีป
+                    </h3>
+                    <ul class="list-disc pl-5 space-y-2 text-sm">
+                        <li>ดนตรีบรรเลงกู่เจิงทุกยามค่ำ</li>
+                        <li>ม้าเร็วมีคอกพักพร้อมหญ้าชั้นดี</li>
+                        <li>ข่าวกรองจากทั่วแผ่นดิน อัปเดตทุกเช้า</li>
+                        <li>สุราจันทร์กระจ่าง (สุรากลั่นเอง) กาละ ๑๐ ตำลึง</li>
+                    </ul>
+                </div>
+
+                <div class="text-center pt-8">
+                    <div class="stamp text-2xl px-4 py-2">
+                        ผ่านการรับรอง<br>โดยยุทธภพ
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="mt-12 text-center opacity-60 text-xs border-t border-[#8b4513]/20 pt-4">
+            ตั้งอยู่ ณ ใจกลางเมืองหลวง ข้างสะพานจันทร์กระจ่าง • เปิดบริการยามรุ่งโรจน์จนถึงยามสาม
+        </div>
+
+        <!-- Decorative Corners -->
+        <div class="absolute top-0 left-0 w-16 h-16 border-t-4 border-l-4 border-[#8b4513]"></div>
+        <div class="absolute top-0 right-0 w-16 h-16 border-t-4 border-r-4 border-[#8b4513]"></div>
+        <div class="absolute bottom-0 left-0 w-16 h-16 border-b-4 border-l-4 border-[#8b4513]"></div>
+        <div class="absolute bottom-0 right-0 w-16 h-16 border-b-4 border-r-4 border-[#8b4513]"></div>
+    </div>
+</body>
+</html>
